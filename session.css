@@ -1,0 +1,26 @@
+.nova-dialog {
+  border: 1px solid var(--border-color);
+  border-radius: 14px;
+  background: #fff;
+  color: var(--text-dark);
+  font: inherit;
+  padding: 22px;
+  width: min(360px, calc(100% - 32px));
+  max-height: calc(100dvh - 32px);
+  overflow: auto;
+  margin: auto;
+}
+.nova-dialog::backdrop { background: #0f172a66; }
+.nova-dialog h2 { margin: 0 0 12px; font-size: 18px; }
+.nova-dialog form, .nova-dialog label { display: grid; gap: 8px; }
+.nova-dialog input, .nova-dialog select, .nova-dialog button {
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 7px 10px;
+  font: inherit;
+  background: #fff;
+  color: inherit;
+}
+.nova-dialog-actions { display: flex; gap: 8px; margin-top: 6px; }
+.nova-dialog-actions button[type=submit] { background: var(--sidebar-bg); color: #fff; }
+.nova-dialog [role=alert] { color: var(--red-text); margin: 0; }
